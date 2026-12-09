@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LiftAxis Garage Door Cost Calculator</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <img src="icons/icon48.png" alt="LiftAxis Garage Doors logo">
+  <div>
+    <h1>Garage Door Cost Calculator</h1>
+    <p class="tagline">LiftAxis Garage Doors · Hamilton, ON</p>
+  </div>
+</header>
+
+<section>
+  <h2>What do you need?</h2>
+  <div class="services">
+    <button data-service="spring" class="active">Broken spring</button>
+    <button data-service="repair">General repair</button>
+    <button data-service="double">New double door</button>
+    <button data-service="single">New single door</button>
+    <button data-service="opener">Opener repair / install</button>
+    <button data-service="panel">Panel replacement</button>
+  </div>
+  <p class="service-note" id="serviceNote"></p>
+</section>
+
+<section>
+  <h2>Discount</h2>
+  <label><input type="radio" name="discount" value="0" checked> No discount</label>
+  <label><input type="radio" name="discount" value="10"> First-time customer −10%</label>
+  <label><input type="radio" name="discount" value="10"> Senior −10%</label>
+  <p class="hint">Offers can't be combined.</p>
+</section>
+
+<section class="result">
+  <h2>Your estimate</h2>
+  <p class="price" id="price"></p>
+  <p class="price-note" id="priceNote"></p>
+  <p class="disclaimer">Rough estimate from our published pricing. Final price after a free on-site estimate — no obligation.</p>
+</section>
+
+<section class="emergency">
+  <a class="call" href="tel:+19055182302">Call now — +1 (905) 518-2302</a>
+  <p>24/7 emergency service · 7 AM–9 PM daily</p>
+  <a class="estimate" href="https://liftaxisgaragedoors.com/" target="_blank" rel="noopener">Get a free estimate — liftaxisgaragedoors.com</a>
+  <p class="areas">Hamilton, Ancaster, Stoney Creek, Dundas, Burlington, Brantford, Oakville, Milton, Mississauga, Grimsby, St. Catharines, Niagara Falls, Thorold, Guelph, Kitchener, Waterloo.</p>
+</section>
+
+<script src="popup.js"></script>
+</body>
+</html>

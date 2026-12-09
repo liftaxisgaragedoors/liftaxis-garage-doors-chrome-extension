@@ -47,6 +47,23 @@ popup itself needs, and it contains no remote code.
 2. Turn on **Developer mode** (top right).
 3. Click **Load unpacked** and select the `extension/` folder.
 
+## Cost calculator extension
+
+The source for a second extension, the LiftAxis Garage Door Cost
+Calculator, lives in [`calculator/`](calculator/).
+
+It estimates a repair or new door cost from our published pricing
+(repairs $150–$450, spring replacement up to $550, standard new
+double door $1,900–$3,800), with a 10% first-time customer or senior
+discount toggle. Jobs without a published price show a free estimate
+instead of a made-up number. It collects no data and needs no
+permissions.
+
+Load it unpacked from `calculator/` the same way as above, or zip its
+contents and upload it to the Chrome Web Store Developer Dashboard
+(listing copy in `calculator/LISTING.md`, assets in
+`calculator/store/`).
+
 ### Publish to the Chrome Web Store
 
 1. Zip the contents of `extension/` (not the folder itself).
